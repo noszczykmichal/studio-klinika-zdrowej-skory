@@ -11,6 +11,7 @@
     "deploy": "sanity deploy",
     "deploy-graphql": "sanity graphql deploy",
     "test": "vitest",
+    "coverage": "vitest run --coverage",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
   },
@@ -30,6 +31,7 @@
     "@sanity/eslint-config-studio": "^7.0.0",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
+    "@vitest/coverage-v8": "^5.1.1",
     "dotenv": "^18.0.10",
     "eslint": "^10.15.0",
     "prettier": "^3.10.1",
