@@ -7,4 +7,12 @@ export default defineConfig({
       "@": path.resolve(import.meta.dirname, "./"),
     },
   },
+  test: {
+    coverage: {
+      provider: "v8",
+      include: ["schemaTypes/**/*.ts", "utils/**/*.ts"],
+      exclude: ["utils/testUtils.ts"],
+      reporter: ["text", "html"],
+    },
+  },
 });
