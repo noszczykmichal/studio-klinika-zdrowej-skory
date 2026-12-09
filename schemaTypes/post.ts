@@ -75,7 +75,7 @@ export default defineType({
       name: "category",
       title: "Kategoria",
       type: "reference",
-      to: { type: "category" },
+      to: { type: "postCategory" },
       validation: (Rule) => Rule.required().error("Proszę wybrać jedną opcję."),
     }),
     defineField({

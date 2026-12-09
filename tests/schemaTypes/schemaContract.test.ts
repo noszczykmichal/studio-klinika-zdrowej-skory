@@ -80,14 +80,6 @@ describe("Schema contract with the frontend", () => {
           },
           "type": "image",
         },
-        "category": {
-          "fields": {
-            "categorySlug": "slug",
-            "description": "text",
-            "title": "string",
-          },
-          "type": "document",
-        },
         "gallery": {
           "fields": {
             "images": {
@@ -115,7 +107,7 @@ describe("Schema contract with the frontend", () => {
             },
             "category": {
               "to": [
-                "category",
+                "postCategory",
               ],
               "type": "reference",
             },
@@ -137,6 +129,14 @@ describe("Schema contract with the frontend", () => {
               ],
               "type": "reference",
             },
+          },
+          "type": "document",
+        },
+        "postCategory": {
+          "fields": {
+            "categorySlug": "slug",
+            "description": "text",
+            "title": "string",
           },
           "type": "document",
         },

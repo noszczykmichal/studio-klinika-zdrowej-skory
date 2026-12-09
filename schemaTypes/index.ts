@@ -1,5 +1,5 @@
 import blockContent from "@/schemaTypes/blockContent";
-import category from "@/schemaTypes/category";
+import postCategory from "@/schemaTypes/postCategory";
 import post from "@/schemaTypes/post";
 import author from "@/schemaTypes/author";
 import treatment from "@/schemaTypes/treatment";
@@ -14,7 +14,7 @@ import privacyPolicy from "@/schemaTypes/privacyPolicy";
 export const schemaTypes = [
   post,
   author,
-  category,
+  postCategory,
   blockContent,
   treatment,
   treatmentCategory,

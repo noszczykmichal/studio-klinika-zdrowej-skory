@@ -1,8 +1,8 @@
 import { defineField, defineType } from "sanity";
 
 export default defineType({
-  name: "category",
-  title: "Kategoria",
+  name: "postCategory",
+  title: "Kategoria posta",
   type: "document",
   fields: [
     defineField({
