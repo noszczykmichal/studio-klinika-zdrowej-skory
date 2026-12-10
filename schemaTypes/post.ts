@@ -17,7 +17,7 @@ export default defineType({
       validation: (Rule) => Rule.required().error("Proszę uzupełnić pole."),
     }),
     defineField({
-      name: "slug",
+      name: "postSlug",
       title: "Slug dla posta",
       type: "slug",
       options: {
