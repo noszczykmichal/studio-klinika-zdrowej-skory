@@ -93,8 +93,8 @@ describe("Schema contract with the frontend", () => {
               "type": "reference",
             },
             "postContent": "blockContent",
+            "postSlug": "slug",
             "publishedAt": "datetime",
-            "slug": "slug",
             "summary": "string",
             "title": "string",
             "treatment": {
