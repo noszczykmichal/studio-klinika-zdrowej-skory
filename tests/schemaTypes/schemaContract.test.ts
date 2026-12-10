@@ -50,20 +50,6 @@ describe("Schema contract with the frontend", () => {
 
     expect(contract).toMatchInlineSnapshot(`
       {
-        "author": {
-          "fields": {
-            "bio": {
-              "of": [
-                "block",
-              ],
-              "type": "array",
-            },
-            "image": "image",
-            "name": "string",
-            "slug": "slug",
-          },
-          "type": "document",
-        },
         "blockContent": {
           "of": [
             "block",
@@ -99,19 +85,13 @@ describe("Schema contract with the frontend", () => {
         "post": {
           "fields": {
             "altForMainImage": "string",
-            "author": {
-              "to": [
-                "author",
-              ],
-              "type": "reference",
-            },
-            "category": {
+            "mainImage": "image",
+            "postCategory": {
               "to": [
                 "postCategory",
               ],
               "type": "reference",
             },
-            "mainImage": "image",
             "postContent": "blockContent",
             "publishedAt": "datetime",
             "slug": "slug",

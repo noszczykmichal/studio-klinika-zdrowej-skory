@@ -50,13 +50,6 @@ export default defineType({
       validation: (Rule) => Rule.required().error("Proszę uzupełnić pole."),
     }),
     defineField({
-      name: "author",
-      title: "Autor",
-      type: "reference",
-      to: { type: "author" },
-      validation: (Rule) => Rule.required().error("Proszę wybrać jedną opcję."),
-    }),
-    defineField({
       name: "mainImage",
       title: "Główny obraz",
       type: "image",
@@ -72,8 +65,8 @@ export default defineType({
       validation: (Rule) => Rule.custom(altValidator),
     }),
     defineField({
-      name: "category",
-      title: "Kategoria",
+      name: "postCategory",
+      title: "Kategoria posta",
       type: "reference",
       to: { type: "postCategory" },
       validation: (Rule) => Rule.required().error("Proszę wybrać jedną opcję."),
@@ -95,12 +88,8 @@ export default defineType({
   preview: {
     select: {
       title: "title",
-      author: "author.name",
+      subtitle: "postCategory.title",
       media: "mainImage",
-    },
-    prepare(selection) {
-      const { author } = selection;
-      return { ...selection, subtitle: author && `by ${author}` };
     },
   },
 });
