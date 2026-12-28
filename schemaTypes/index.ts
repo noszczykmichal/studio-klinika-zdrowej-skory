@@ -9,6 +9,7 @@ import gallery from "@/schemaTypes/gallery";
 import blockContentImage from "@/schemaTypes/blockContentImage";
 import tableWithCaption from "@/schemaTypes/tableWithCaption";
 import privacyPolicy from "@/schemaTypes/privacyPolicy";
+import aboutMe from "@/schemaTypes/aboutMe";
 
 export const schemaTypes = [
   post,
@@ -22,4 +23,5 @@ export const schemaTypes = [
   blockContentImage,
   tableWithCaption,
   privacyPolicy,
+  aboutMe,
 ];

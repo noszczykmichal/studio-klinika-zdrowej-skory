@@ -1,6 +1,6 @@
 import type { StructureResolver } from "sanity/structure";
 
-export const SINGLETON_TYPES = new Set(["privacyPolicy"]);
+export const SINGLETON_TYPES = new Set(["privacyPolicy", "aboutMe"]);
 
 export const structure: StructureResolver = (S) =>
   S.list()
@@ -9,6 +9,11 @@ export const structure: StructureResolver = (S) =>
       S.listItem().title("Polityka prywatności").id("privacyPolicy").child(
         S.document().schemaType("privacyPolicy").documentId("privacyPolicy"), // <-- fixed ID, always the same doc
       ),
+
+      S.listItem()
+        .title("O mnie")
+        .id("aboutMe")
+        .child(S.document().schemaType("aboutMe").documentId("aboutMe")),
 
       S.divider(),
 
