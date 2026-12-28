@@ -54,8 +54,10 @@ describe("Schema contract with the frontend", () => {
           "fields": {
             "aboutMeContent": "blockContent",
             "altForMainImage": "string",
+            "header": "string",
             "mainImage": "image",
             "metaDescription": "text",
+            "subHeader": "string",
           },
           "type": "document",
         },

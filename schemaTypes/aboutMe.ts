@@ -40,6 +40,18 @@ export default defineType({
       validation: (Rule) => Rule.custom(altValidator),
     }),
     defineField({
+      name: "header",
+      title: "Nagłówek",
+      type: "string",
+      validation: (Rule) => Rule.required().error("Proszę uzupełnić pole."),
+    }),
+    defineField({
+      name: "subHeader",
+      title: "Podtytuł",
+      type: "string",
+      validation: (Rule) => Rule.required().error("Proszę uzupełnić pole."),
+    }),
+    defineField({
       name: "aboutMeContent",
       title: "Treść strony",
       type: "blockContent",
