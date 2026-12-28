@@ -28,7 +28,7 @@ When writing a PR summary/description, always output it as raw Markdown inside a
 
 - **Path alias `@/` → repo root.** Configured twice: in the Vite config inside [sanity.cli.ts](sanity.cli.ts) (for the Studio) and in [vitest.config.mts](vitest.config.mts) (for tests). Keep both in sync.
 - **Schemas** live in [schemaTypes/](schemaTypes/) and must be registered in [schemaTypes/index.ts](schemaTypes/index.ts). Content is modeled as two parallel hierarchies: `treatment` → `treatmentCategory` and `training` → `trainingCategory`, plus blog (`post`, `author`, `category`), `gallery`, and reusable object types (`blockContent`, `blockContentImage`, `tableWithCaption`).
-- **Singletons**: [structure.ts](structure.ts) exports `SINGLETON_TYPES` (currently `privacyPolicy`). The custom desk structure pins it to a fixed document ID and hides it from the generic type lists; [sanity.config.ts](sanity.config.ts) strips `duplicate`/`delete` actions for those types. Adding a new singleton means updating `SINGLETON_TYPES` and adding a list item in `structure.ts`.
+- **Singletons**: [structure.ts](structure.ts) exports `SINGLETON_TYPES` (currently `privacyPolicy` and `aboutMe`). The custom desk structure pins each to a fixed document ID and hides them from the generic type lists; [sanity.config.ts](sanity.config.ts) strips `duplicate`/`delete` actions for those types. Adding a new singleton means updating `SINGLETON_TYPES` and adding a list item in `structure.ts`.
 - **Validation** is centralized in [utils/validators.ts](utils/validators.ts) as factory functions passed to `Rule.custom(...)`:
   - `altValidator` — image alt text required and must end with a period.
   - `lengthValidatorWithLength(n)` — required + max length.

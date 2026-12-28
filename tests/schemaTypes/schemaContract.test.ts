@@ -50,6 +50,15 @@ describe("Schema contract with the frontend", () => {
 
     expect(contract).toMatchInlineSnapshot(`
       {
+        "aboutMe": {
+          "fields": {
+            "aboutMeContent": "blockContent",
+            "altForMainImage": "string",
+            "mainImage": "image",
+            "metaDescription": "text",
+          },
+          "type": "document",
+        },
         "blockContent": {
           "of": [
             "block",
